@@ -1,4 +1,4 @@
-_Disclaimer: This is an example of release notes on GitHub Wiki for Nikita Rosa's technical writing portfolio. Nikita Rosa is not affiliated with Grab in any way. This is for example purposes only. _
+_**Disclaimer: This is an example of release notes on GitHub Wiki for Nikita Rosa's technical writing portfolio. Nikita Rosa is not affiliated with Grab in any way. This is for example purposes only.**_
 
 ![alt](https://pluspng.com/logo-img/middle/gr88gracf8b-grab-logo-grab-logo-png-transparent-amp-svg-vector-freebie-supply.png)
 
@@ -10,7 +10,7 @@ There are four advantages to using a Family Account, including:
 
 # 1. Automatically receive notifications and trip location information
 
-![alt](https://assets.grab.com/wp-content/uploads/sites/9/2024/11/26153846/Dengan-menggunakan-fitur-Akun-Keluarga-akun-admin-otomatis-mendapatkan-notifikasi-dan-informasi-perjalanan-yang-dipesan.-.gif)
+> ![alt](https://assets.grab.com/wp-content/uploads/sites/9/2024/11/26153846/Dengan-menggunakan-fitur-Akun-Keluarga-akun-admin-otomatis-mendapatkan-notifikasi-dan-informasi-perjalanan-yang-dipesan.-.gif)
 
 The admin account can monitor the location of family members on the map and receive notifications when family members board and disembark.
 
