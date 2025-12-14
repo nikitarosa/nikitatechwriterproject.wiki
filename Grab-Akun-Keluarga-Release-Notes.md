@@ -8,15 +8,21 @@ Tyas Widyastuti, Director of Mobility and Logistics, Grab Indonesia, explained t
 
 There are four advantages to using a Family Account, including:
 
-1. Automatically receive notifications and trip location information
+# 1. Automatically receive notifications and trip location information
+
+![alt](https://assets.grab.com/wp-content/uploads/sites/9/2024/11/26153846/Dengan-menggunakan-fitur-Akun-Keluarga-akun-admin-otomatis-mendapatkan-notifikasi-dan-informasi-perjalanan-yang-dipesan.-.gif)
 
 The admin account can monitor the location of family members on the map and receive notifications when family members board and disembark.
 
-2. Chat with Driver Partners
+# 2. Chat with Driver Partners
+
+![alt](https://assets.grab.com/wp-content/uploads/sites/9/2024/11/26154447/Fitur-Akun-Keluarga-dilengkapi-dengan-chat-tiga-arah-yang-memungkinkan-Akun-Admin-dapat-berkomunikasi-dengan-Mitra-Pengemudi-serta-menjaga-keselamatan-anggota-keluarga-selama-perjalanan.gif)
 
 The three-way chat feature allows the admin account to communicate directly with driver partners, including providing special instructions, additional information about pickup and drop-off locations, and ensuring the safety of family members during the trip.
 
-3. Centralized Payment
+# 3. Centralized Payment
+
+![alt](https://assets.grab.com/wp-content/uploads/sites/9/2024/11/26154545/Metode-pembayaran-pada-fitur-Akun-Keluarga-dirancang-satu-pintu-ke-Akun-Admin-sehingga-lebih-praktis.gif)
 
 Payment for trips can be made using the Admin Account's payment method, so family members don't need to worry about not having enough cash or a digital wallet to cover the trip.
 
