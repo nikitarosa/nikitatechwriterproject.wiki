@@ -1,5 +1,7 @@
 _Disclaimer: This is an example of release notes on GitHub Wiki for Nikita Rosa's technical writing portfolio. Nikita Rosa is not affiliated with Grab in any way. This is for example purposes only. _
 
+![alt](https://pluspng.com/logo-img/middle/gr88gracf8b-grab-logo-grab-logo-png-transparent-amp-svg-vector-freebie-supply.png)
+
 Grab Indonesia is ready to announce Pantau Keluarga feature, allowing users to monitor their family members' trips in real time, chat with driver partners, and even pay for their trips. One Family Account can accommodate up to 10 accounts, consisting of one admin account and nine member accounts.
 
 Tyas Widyastuti, Director of Mobility and Logistics, Grab Indonesia, explained that this feature was created based on feedback from various parties who wanted the convenience of automatically monitoring family members' trips. "Many people, especially mothers or children with elderly parents, wish they could track their children's or parents' locations while traveling with Grab. Despite the Share My Ride feature, many people sometimes forget to send their location or simply don't use it because they're unfamiliar with the app on their phones. This Family Account feature is expected to be a real solution to make every trip easier, safer, and more comfortable for families in Indonesia."
